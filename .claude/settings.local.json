@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/uv add:*)",
+      "Bash(uv add:*)",
+      "Bash(ls:*)",
+      "Bash(find:*)",
+      "Bash(.venv/Scripts/alembic.exe:*)",
+      "Bash(alembic revision:*)"
+    ]
+  }
+}
